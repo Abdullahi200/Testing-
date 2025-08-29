@@ -1,0 +1,20 @@
+# Create a new folder and move into it
+mkdir test-repo
+cd test-repo
+
+# Initialize Git
+git init
+
+# Create a file
+echo "# Test Repo" >> README.md
+
+# Stage and commit
+git add README.md
+git commit -m "Initial commit"
+
+# Connect to GitHub
+git branch -M main
+git remote add origin https://github.com/Abdullahi200/test-repo.git
+
+# Push to GitHub
+git push -u origin main
